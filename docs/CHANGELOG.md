@@ -2,6 +2,11 @@
 
 Newest first. One entry for each session or change: what was done and why.
 
+## 2026-12-22 · booking references and lodging off the public pages
+
+- Asked by Pedro on 22 Dec 2026 ("remove that"). `index.html`: the airline booking reference (two places) and the street address of the rented flat (six places) are gone; the text says only "Airbnb" or the district. `archive/bielsko-2026/index.html`: the airline booking reference and the hotel confirmation number.
+- Not changed: hotels, arenas and other public places. The git history keeps the old versions.
+
 ## 2026-12-22 · the shared pipeline (restructure step P12)
 
 - The shared pipeline of `apcanario/toolkit` v0.26.1, by `template/adopt.py`: project template, guard, gate, board.
