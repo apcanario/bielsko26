@@ -1,0 +1,12 @@
+{
+  "name": "bielsko26",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/check.mjs",
+    "gate": "python3 .agent/gate.py run --base origin/main"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}

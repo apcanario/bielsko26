@@ -1,0 +1,24 @@
+# Repo profile. Format: apcanario/personal-assistant-vault system/pipeline/profile.md. First version by toolkit `template/adopt.py`.
+type = "code"
+skills = []
+modules = []
+
+[commands]
+check = "node tests/check.mjs"
+gate = "python3 .agent/gate.py run --base origin/main"
+full = ""
+
+[paths]
+spec = ""
+backlog = "backlog/"
+changelog = "docs/CHANGELOG.md"
+next = "docs/NEXT.md"
+
+[budget]
+full_minutes = 0
+code_lines = 0
+
+
+[on_purpose]
+release = "no version file and no android/: a site without versions"
+nightly = "tests/check.mjs takes seconds and is every check: the gate runs all of it"

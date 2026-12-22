@@ -1,0 +1,15 @@
+# Changelog
+
+Newest first. One entry for each session or change: what was done and why.
+
+## 2026-12-22 · the shared pipeline (restructure step P12)
+
+- The shared pipeline of `apcanario/toolkit` v0.26.1, by `template/adopt.py`: project template, guard, gate, board.
+- New check `tests/check.mjs` (Node and Chromium): the repo had none, so the gate would have run no test.
+- The deploy now publishes a staged copy (`tools/site.sh`): `index.html`, `archive/`, `.nojekyll`. These are the files that were served before. Without this, each process file would get a public address on the site.
+- `pages.yml`: actions pinned by commit, write permissions only on the deploy job, a change of only `design/` or Markdown starts no deploy.
+- Ruling: every `.md` file is documentation and runs no check. Why: no page is built from it. Cost if wrong: one glob in `.agent/gate.toml`.
+- Ruling: a list of what is served, not a list of what is left out. Why: a new process file must not become public by default. Cost if wrong: a new site file needs one word in `tools/site.sh`; the check fails on a link to it until then.
+- Ruling: the check blocks each request that leaves the machine, so external links are not tested for life. Why: the gate must not fail because another site is down. Cost if wrong: a dead external link stays.
+- Ruling: no nightly run and no release (`[on_purpose]` in the profile). Cost if wrong: one line and `copier update`.
+- No site file changed.

@@ -1,0 +1,24 @@
+# Gate config. Format: toolkit gate/README.md. First version by toolkit `template/adopt.py`, from the tracked files.
+# One step: commands.check of the profile. A docs-only change runs nothing; a change of each other file runs all of it.
+[gate]
+docs = ["**/*.md", "docs/**", "portfolio/**", "backlog/**", "marketing/**", ".agent/**", ".agents/**", ".claude/**", "scripts/guard/**", ".copier-answers.yml", ".gitignore"]
+# design/ is here, not in docs: a change of design/tokens.json must run the checks.
+# In no standard list, so named one by one: .nojekyll, archive/**
+# Each runs the checks: move one that needs no test to docs.
+force = ["package.json", "package-lock.json", ".github/**", "design/**", "*.toml", "*.html", "tests/**", "tools/**", ".nojekyll", "archive/**"]
+source = []
+shared = []
+
+[unit]
+full = "node tests/check.mjs"
+slow = []
+
+[smoke]
+parts = []
+
+[seed]
+small = {}
+
+[quarantine]
+parts = []
+tests = []
