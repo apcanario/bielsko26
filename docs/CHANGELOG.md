@@ -2,6 +2,12 @@
 
 Newest first. One entry for each session or change: what was done and why.
 
+## 2026-12-23 · the shared pipeline kept in line: toolkit v0.27.0, v0.28.0 and v0.28.1
+
+- Guard of `apcanario/toolkit` v0.27.0, v0.28.0 and v0.28.1, by `guard/update-all.sh`: only the files that the toolkit owns. v0.28.0 lets the check `gate` run on several machines; v0.28.1 gives each download a time limit and a second server.
+- The newest project template, by `copier update`.
+- No file of the product changed. Written after the merges, from the git history.
+
 ## 2026-12-22 · booking references and lodging off the public pages
 
 - Asked by Pedro on 22 Dec 2026 ("remove that"). `index.html`: the airline booking reference (two places) and the street address of the rented flat (six places) are gone; the text says only "Airbnb" or the district. `archive/bielsko-2026/index.html`: the airline booking reference and the hotel confirmation number.
